@@ -71,7 +71,7 @@ T = ((CW – EW) / SW) * ((CH-EH) / SH) * ST
 
 `Mat matDispROI = matDisp(Rect(0, 0, 120, 90));`
 
-`cv::Resize(matCap, matCapResize, cv::Size(80,60), 0, 0, CV_INTER_NEAREST);`
+`cv::Resize(matCap, matCapResize, cv::Size(120,90), 0, 0, CV_INTER_NEAREST);`
 
 `matCapResize.CopyTo(matDispROI); `
 
